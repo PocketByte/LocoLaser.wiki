@@ -24,9 +24,12 @@ Config is a file with JSON object that must contain configuration of platform an
 ##### Platform
 Platform can be defined by single string("android", "ios" etc.), by JSON object that represent configured platform or 
 by Array of platforms that can contain both Strings and JSON objects.<br>
+More information about configuring mobile platforms you can read in <a href="https://github.com/PocketByte/LocoLaser/wiki/Platform:-Android-and-iOS">Platform: Android and iOS</a>
 
 ##### Source
-Source can be defined by JSON object that represent configured platform or by Array of sources<br>
+Source can be defined by single string("android", "ios" etc.), by JSON object that represent configured platform or by Array of sources<br>
+More information about configuring Google Sheets source you can read in <a href="https://github.com/PocketByte/LocoLaser/wiki/Source:-Google-Sheet">Source: Google Sheet</a>
+Also you able to use string **`null`** to define empty source.
 
 ##### Other config properties
 - **`work_dir`** - String. Path to work directory. Other related paths will be related to this work dir. By default is directory of the configuration file.
