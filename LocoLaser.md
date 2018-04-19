@@ -1,4 +1,3 @@
-# LocoLaser
 LocoLaser - Localization tool for Android and iOS to import localized strings from Google Sheets.
 ##### Related Git's
 Gradle plugin: https://github.com/PocketByte/locolaser-gradle-plugin
