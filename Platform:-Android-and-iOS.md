@@ -1,3 +1,11 @@
+### Gradle dependency
+```gradle
+dependencies {
+    localize 'ru.pocketbyte.locolaser:platform-mobile:1.2.1'
+}
+```
+
+### Config
 Mobile Platform can be defined by single string or by JSON object. In case of string you can use following values:
 - *`android`* - Adroid platform (Android XML Resource files). Default temp folder: "./build/tmp/";
 - *`ios`* - iOS platform. (iOS string resource files). Default temp folder: "../DerivedData/LocoLaserTemp/".
