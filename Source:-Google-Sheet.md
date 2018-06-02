@@ -1,3 +1,10 @@
+### Gradle dependency
+```gradle
+dependencies {
+    localize 'ru.pocketbyte.locolaser:source-googlesheet:1.2.1'
+}
+```
+### Config
 Google Sheet source config is a JSON object that has following structure:
 ```
 {
@@ -21,7 +28,7 @@ Each field in JSON has following purpose:
 - **`column_comment`** - String. Column title which contain comment. Not necessary property, by default no comments.
 - **`credential_file`** - String. Path to OAUth credential file. Not necessary property.
 
-##### Example
+#### Example
 Here is theexample of LocoLaser config where as a source used Google Sheet
 ```json
 {
