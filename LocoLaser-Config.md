@@ -1,9 +1,3 @@
-LocoLaser - Localization tool for Android and iOS to import localized strings from Google Sheets.
-##### Related Git's
-Gradle plugin: https://github.com/PocketByte/locolaser-gradle-plugin
-<br>Android Example: https://github.com/PocketByte/locolaser-android-example
-<br>iOS Example: https://github.com/PocketByte/locolaser-ios-example
-### Config structure
 Config is a file with JSON object that must contain configuration of platform and source:
 ```
 {
@@ -54,13 +48,13 @@ Also you able to use string **`null`** to define empty source.
 }
 ```
 
-### Console arguments
+#### Override config properties via console arguments
 You can override config properties by adding additional console arguments:
 - **`--force`** or **`--f`** - Sets `force_import = true`.
 - **`-cs`** - String. Override config property `conflict_strategy`.
 - **`-delay`** - Long. Override config property `delay`.
 
 For example:
-```
-java -jar locolaser-google.jar locolaser_config.json --f -cs export_new_platform
+``` Bash
+java -cp "core.jar:platform-mobile.jar:source-googlesheet.jar" ru.pocketbyte.locolaser.Main "localization_config.json" --f -cs export_new_platform
 ```
