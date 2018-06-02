@@ -8,7 +8,8 @@ Config is a file with JSON object that must contain configuration of platform an
         "keep_new_platform" |
         "export_new_platform"
     ),
-    "work_dir" : (Path to dir)
+    "work_dir" : (Path to dir),
+    "temp_dir" : (Path to dir),
     "force_import" : (false | true),
     "duplicate_comments" : (false | true),
     "delay" : (Integer value)
@@ -26,6 +27,7 @@ Also you able to use string **`null`** to define empty source.
 
 ##### Other config properties
 - **`work_dir`** - String. Path to work directory. Other related paths will be related to this work dir. By default is directory of the configuration file.
+- **`temp_dir`** - String. Path to directory for temporary files. By default will used default temp folder of the first platform.
 - **`force_import`** - Boolean. Import doesn't execute without a need, but if `force_import` is `true` import will be executed any way.
 - **`conflict_strategy`** - String. Define which action should performed for conflicts. There is 3 actions:
   * `remove_platform` - Remove platform resources and replace it with resources from sheet. Default value.
