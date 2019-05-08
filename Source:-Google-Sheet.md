@@ -23,7 +23,7 @@ Each field in JSON has following purpose:
 - **`id`** - String. ID of the Google Sheet. You can get it from sheet url (https://docs.google.com/spreadsheets/d/**sheet_id**).
 - **`worksheet_title`** - Title of the worksheet with localized strings. Not necessary property, by default will used first worksheet of the sheet.
 - **`column_key`** - String. Column title which contain string key's.
-- **`column_locales`** - String array. Array of the column titles which contain localized strings. Column title will be used for locale name. First locale will import as base locale.
+- **`column_locales`** - String array. Array of the column titles which contain localized strings. Column title will be used for locale name. You can use keyword `base` to specify base locale. If base locale not set or column with base locale not exists, first locale in provided locales list will import as base locale also.
 - **`column_quantity`** - String. Column title which contain quantity. Not necessary property, by default no quantities.
 - **`column_comment`** - String. Column title which contain comment. Not necessary property, by default no comments.
 - **`credential_file`** - String. Path to OAUth credential file. Not necessary property.
