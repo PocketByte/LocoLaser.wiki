@@ -57,6 +57,8 @@ You can override config properties by adding additional console arguments:
 - **`--force`** or **`--f`** - Sets `force_import = true`.
 - **`-cs`** - String. Override config property `conflict_strategy`.
 - **`-delay`** - Long. Override config property `delay`.
+- **`-workDir`** - String. Override config property `work_dir`.
+- **`-tempDir`** - String. Override config property `temp_dir`.
 
 For example:
 ``` Bash
